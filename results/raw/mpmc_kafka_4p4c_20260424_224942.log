@@ -1,0 +1,924 @@
+2026-04-24 22:49:42,645 main ERROR RollingFileManager (benchmark-worker.log) java.io.FileNotFoundException: benchmark-worker.log (Permission denied) java.io.FileNotFoundException: benchmark-worker.log (Permission denied)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:155)
+	at org.apache.logging.log4j.core.appender.rolling.RollingFileManager$RollingFileManagerFactory.createManager(RollingFileManager.java:746)
+	at org.apache.logging.log4j.core.appender.rolling.RollingFileManager$RollingFileManagerFactory.createManager(RollingFileManager.java:716)
+	at org.apache.logging.log4j.core.appender.AbstractManager.getManager(AbstractManager.java:114)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.getManager(OutputStreamManager.java:100)
+	at org.apache.logging.log4j.core.appender.rolling.RollingFileManager.getFileManager(RollingFileManager.java:217)
+	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:146)
+	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:62)
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.build(PluginBuilder.java:122)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createPluginObject(AbstractConfiguration.java:1120)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1045)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1037)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.doConfigure(AbstractConfiguration.java:651)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.initialize(AbstractConfiguration.java:247)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.start(AbstractConfiguration.java:293)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:626)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:699)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:716)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:270)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getContext(AbstractLoggerAdapter.java:137)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getContext(Log4jLoggerFactory.java:55)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getLogger(AbstractLoggerAdapter.java:47)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getLogger(Log4jLoggerFactory.java:33)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:358)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:383)
+	at io.openmessaging.benchmark.Benchmark.<clinit>(Benchmark.java:215)
+
+2026-04-24 22:49:42,647 main ERROR Could not create plugin of type class org.apache.logging.log4j.core.appender.RollingFileAppender for element RollingFile: java.lang.IllegalStateException: ManagerFactory [org.apache.logging.log4j.core.appender.rolling.RollingFileManager$RollingFileManagerFactory@4d0d9fe7] unable to create manager for [benchmark-worker.log] with data [org.apache.logging.log4j.core.appender.rolling.RollingFileManager$FactoryData@c430e6c[pattern=benchmark-worker.log.%d{yyyy-MM-dd-hh-mm-ss}.gz, append=true, bufferedIO=true, bufferSize=8192, policy=CompositeTriggeringPolicy(policies=[SizeBasedTriggeringPolicy(size=104857600)]), strategy=DefaultRolloverStrategy(min=1, max=10, useMax=true), advertiseURI=null, layout=%d{HH:mm:ss.SSS} [%t] %-4level %c{1} - %msg%n, filePermissions=null, fileOwner=null]] java.lang.IllegalStateException: ManagerFactory [org.apache.logging.log4j.core.appender.rolling.RollingFileManager$RollingFileManagerFactory@4d0d9fe7] unable to create manager for [benchmark-worker.log] with data [org.apache.logging.log4j.core.appender.rolling.RollingFileManager$FactoryData@c430e6c[pattern=benchmark-worker.log.%d{yyyy-MM-dd-hh-mm-ss}.gz, append=true, bufferedIO=true, bufferSize=8192, policy=CompositeTriggeringPolicy(policies=[SizeBasedTriggeringPolicy(size=104857600)]), strategy=DefaultRolloverStrategy(min=1, max=10, useMax=true), advertiseURI=null, layout=%d{HH:mm:ss.SSS} [%t] %-4level %c{1} - %msg%n, filePermissions=null, fileOwner=null]]
+	at org.apache.logging.log4j.core.appender.AbstractManager.getManager(AbstractManager.java:116)
+	at org.apache.logging.log4j.core.appender.OutputStreamManager.getManager(OutputStreamManager.java:100)
+	at org.apache.logging.log4j.core.appender.rolling.RollingFileManager.getFileManager(RollingFileManager.java:217)
+	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:146)
+	at org.apache.logging.log4j.core.appender.RollingFileAppender$Builder.build(RollingFileAppender.java:62)
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.build(PluginBuilder.java:122)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createPluginObject(AbstractConfiguration.java:1120)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1045)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1037)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.doConfigure(AbstractConfiguration.java:651)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.initialize(AbstractConfiguration.java:247)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.start(AbstractConfiguration.java:293)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:626)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:699)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:716)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:270)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getContext(AbstractLoggerAdapter.java:137)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getContext(Log4jLoggerFactory.java:55)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getLogger(AbstractLoggerAdapter.java:47)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getLogger(Log4jLoggerFactory.java:33)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:358)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:383)
+	at io.openmessaging.benchmark.Benchmark.<clinit>(Benchmark.java:215)
+
+2026-04-24 22:49:42,648 main ERROR Unable to invoke factory method in class org.apache.logging.log4j.core.appender.RollingFileAppender for element RollingFile: java.lang.IllegalStateException: No factory method found for class org.apache.logging.log4j.core.appender.RollingFileAppender java.lang.IllegalStateException: No factory method found for class org.apache.logging.log4j.core.appender.RollingFileAppender
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.findFactoryMethod(PluginBuilder.java:236)
+	at org.apache.logging.log4j.core.config.plugins.util.PluginBuilder.build(PluginBuilder.java:134)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createPluginObject(AbstractConfiguration.java:1120)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1045)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.createConfiguration(AbstractConfiguration.java:1037)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.doConfigure(AbstractConfiguration.java:651)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.initialize(AbstractConfiguration.java:247)
+	at org.apache.logging.log4j.core.config.AbstractConfiguration.start(AbstractConfiguration.java:293)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:626)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:699)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:716)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:270)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getContext(AbstractLoggerAdapter.java:137)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getContext(Log4jLoggerFactory.java:55)
+	at org.apache.logging.log4j.spi.AbstractLoggerAdapter.getLogger(AbstractLoggerAdapter.java:47)
+	at org.apache.logging.slf4j.Log4jLoggerFactory.getLogger(Log4jLoggerFactory.java:33)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:358)
+	at org.slf4j.LoggerFactory.getLogger(LoggerFactory.java:383)
+	at io.openmessaging.benchmark.Benchmark.<clinit>(Benchmark.java:215)
+
+2026-04-24 22:49:42,648 main ERROR Null object returned for RollingFile in Appenders.
+2026-04-24 22:49:42,649 main ERROR Unable to locate appender "RollingFile" for logger config "root"
+22:49:42.696 [main] INFO Benchmark - Starting benchmark with config: {
+  "drivers" : [ "/Users/rakshith/Desktop/mq-benchmark/drivers/kafka/kafka-throughput.yaml" ],
+  "workers" : null,
+  "workersFile" : null,
+  "workloads" : [ "/Users/rakshith/Desktop/mq-benchmark/workloads/mpmc/mpmc-4p4c.yaml" ],
+  "output" : null
+}
+22:49:42.707 [main] INFO Benchmark - Workloads: {
+  "mpmc-4p4c" : {
+    "name" : "mpmc-4p4c",
+    "topics" : 1,
+    "partitionsPerTopic" : 4,
+    "keyDistributor" : "NO_KEY",
+    "messageSize" : 1024,
+    "useRandomizedPayloads" : true,
+    "randomBytesRatio" : 0.0,
+    "randomizedPayloadPoolSize" : 1000,
+    "payloadFile" : null,
+    "subscriptionsPerTopic" : 1,
+    "producersPerTopic" : 4,
+    "consumerPerSubscription" : 1,
+    "producerRate" : 0,
+    "consumerBacklogSizeGB" : 0,
+    "backlogDrainRatio" : 1.0,
+    "testDurationMinutes" : 5,
+    "warmupDurationMinutes" : 1
+  }
+}
+22:49:42.717 [main] INFO Benchmark - --------------- WORKLOAD : mpmc-4p4c --- DRIVER : null---------------
+22:49:43.645 [main] INFO LocalWorker - Driver: {
+  "name" : null,
+  "driverClass" : "io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver"
+}
+22:49:43.655 [main] INFO AdminClientConfig - AdminClientConfig values: 
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+22:49:43.680 [main] INFO AppInfoParser - Kafka version: 3.2.1
+22:49:43.680 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+22:49:43.680 [main] INFO AppInfoParser - Kafka startTimeMs: 1777051183679
+22:49:43.870 [main] INFO LocalWorker - Created 1 topics in 188.671917 ms
+22:49:43.870 [main] INFO WorkloadGenerator - Created 1 topics in 188.88575 ms
+22:49:43.874 [main] INFO ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = sub-000-SOM3E0w
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 10485760
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+22:49:43.892 [main] INFO AppInfoParser - Kafka version: 3.2.1
+22:49:43.892 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+22:49:43.892 [main] INFO AppInfoParser - Kafka startTimeMs: 1777051183892
+22:49:43.893 [main] INFO KafkaConsumer - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Subscribed to topic(s): test-topic-0000000-69hKCzY
+22:49:43.894 [main] INFO LocalWorker - Created 1 consumers in 23.933959 ms
+22:49:43.894 [main] INFO WorkloadGenerator - Created 1 consumers in 24.001583 ms
+22:49:43.896 [main] INFO ProducerConfig - Idempotence will be disabled because acks is set to 1, not set to 'all'.
+22:49:43.897 [main] INFO ProducerConfig - ProducerConfig values: 
+	acks = 1
+	batch.size = 1048576
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 67108864
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 4194304
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.class = class org.apache.kafka.clients.producer.internals.DefaultPartitioner
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+
+22:49:43.899 [pool-3-thread-1] INFO Metadata - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-1 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.899 [pool-3-thread-1] INFO Metadata - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-3 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.899 [pool-3-thread-1] INFO Metadata - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-2 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.899 [pool-3-thread-1] INFO Metadata - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-0 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.901 [pool-3-thread-1] INFO Metadata - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Cluster ID: JYR7EAkdQkiQDN9kFCIODw
+22:49:43.901 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+22:49:43.902 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] (Re-)joining group
+22:49:43.904 [main] INFO AppInfoParser - Kafka version: 3.2.1
+22:49:43.904 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+22:49:43.904 [main] INFO AppInfoParser - Kafka startTimeMs: 1777051183904
+22:49:43.905 [main] INFO ProducerConfig - Idempotence will be disabled because acks is set to 1, not set to 'all'.
+22:49:43.905 [main] INFO ProducerConfig - ProducerConfig values: 
+	acks = 1
+	batch.size = 1048576
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 67108864
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 4194304
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.class = class org.apache.kafka.clients.producer.internals.DefaultPartitioner
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+
+22:49:43.907 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Cluster ID: JYR7EAkdQkiQDN9kFCIODw
+22:49:43.907 [main] INFO AppInfoParser - Kafka version: 3.2.1
+22:49:43.907 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+22:49:43.907 [main] INFO AppInfoParser - Kafka startTimeMs: 1777051183907
+22:49:43.908 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Request joining group due to: need to re-join with the given member-id: mq-bench-kafka-a6005e44-f274-429c-8bb7-1c5de513ffa0
+22:49:43.908 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+22:49:43.908 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] (Re-)joining group
+22:49:43.909 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Cluster ID: JYR7EAkdQkiQDN9kFCIODw
+22:49:43.907 [main] WARN AppInfoParser - Error registering AppInfo mbean
+javax.management.InstanceAlreadyExistsException: kafka.producer:type=app-info,id=mq-bench-kafka
+	at com.sun.jmx.mbeanserver.Repository.addMBean(Repository.java:436) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerWithRepository(DefaultMBeanServerInterceptor.java:1865) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerDynamicMBean(DefaultMBeanServerInterceptor.java:960) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerObject(DefaultMBeanServerInterceptor.java:895) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerMBean(DefaultMBeanServerInterceptor.java:320) ~[?:?]
+	at com.sun.jmx.mbeanserver.JmxMBeanServer.registerMBean(JmxMBeanServer.java:523) ~[?:?]
+	at org.apache.kafka.common.utils.AppInfoParser.registerAppInfo(AppInfoParser.java:64) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:433) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:289) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:316) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:301) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver.createProducer(KafkaBenchmarkDriver.java:109) ~[io.openmessaging.benchmark-driver-kafka-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.driver.BenchmarkDriver.lambda$createProducers$2(BenchmarkDriver.java:87) ~[io.openmessaging.benchmark-driver-api-0.0.1-SNAPSHOT.jar:?]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625) ~[?:?]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921) ~[?:?]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[?:?]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682) ~[?:?]
+	at io.openmessaging.benchmark.driver.BenchmarkDriver.createProducers(BenchmarkDriver.java:87) ~[io.openmessaging.benchmark-driver-api-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.worker.LocalWorker.createProducers(LocalWorker.java:134) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.WorkloadGenerator.createProducers(WorkloadGenerator.java:267) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.WorkloadGenerator.run(WorkloadGenerator.java:77) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.Benchmark.lambda$main$0(Benchmark.java:173) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at io.openmessaging.benchmark.Benchmark.lambda$main$1(Benchmark.java:153) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.TreeMap.forEach(TreeMap.java:1282) [?:?]
+	at io.openmessaging.benchmark.Benchmark.main(Benchmark.java:151) [io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+22:49:43.912 [main] INFO ProducerConfig - Idempotence will be disabled because acks is set to 1, not set to 'all'.
+22:49:43.912 [main] INFO ProducerConfig - ProducerConfig values: 
+	acks = 1
+	batch.size = 1048576
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 67108864
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 4194304
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.class = class org.apache.kafka.clients.producer.internals.DefaultPartitioner
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+
+22:49:43.914 [main] INFO AppInfoParser - Kafka version: 3.2.1
+22:49:43.914 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+22:49:43.914 [main] INFO AppInfoParser - Kafka startTimeMs: 1777051183914
+22:49:43.914 [main] WARN AppInfoParser - Error registering AppInfo mbean
+javax.management.InstanceAlreadyExistsException: kafka.producer:type=app-info,id=mq-bench-kafka
+	at com.sun.jmx.mbeanserver.Repository.addMBean(Repository.java:436) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerWithRepository(DefaultMBeanServerInterceptor.java:1865) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerDynamicMBean(DefaultMBeanServerInterceptor.java:960) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerObject(DefaultMBeanServerInterceptor.java:895) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerMBean(DefaultMBeanServerInterceptor.java:320) ~[?:?]
+	at com.sun.jmx.mbeanserver.JmxMBeanServer.registerMBean(JmxMBeanServer.java:523) ~[?:?]
+	at org.apache.kafka.common.utils.AppInfoParser.registerAppInfo(AppInfoParser.java:64) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:433) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:289) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:316) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:301) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver.createProducer(KafkaBenchmarkDriver.java:109) ~[io.openmessaging.benchmark-driver-kafka-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.driver.BenchmarkDriver.lambda$createProducers$2(BenchmarkDriver.java:87) ~[io.openmessaging.benchmark-driver-api-0.0.1-SNAPSHOT.jar:?]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625) ~[?:?]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921) ~[?:?]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[?:?]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682) ~[?:?]
+	at io.openmessaging.benchmark.driver.BenchmarkDriver.createProducers(BenchmarkDriver.java:87) ~[io.openmessaging.benchmark-driver-api-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.worker.LocalWorker.createProducers(LocalWorker.java:134) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.WorkloadGenerator.createProducers(WorkloadGenerator.java:267) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.WorkloadGenerator.run(WorkloadGenerator.java:77) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.Benchmark.lambda$main$0(Benchmark.java:173) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at io.openmessaging.benchmark.Benchmark.lambda$main$1(Benchmark.java:153) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.TreeMap.forEach(TreeMap.java:1282) [?:?]
+	at io.openmessaging.benchmark.Benchmark.main(Benchmark.java:151) [io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+22:49:43.915 [main] INFO ProducerConfig - Idempotence will be disabled because acks is set to 1, not set to 'all'.
+22:49:43.915 [main] INFO ProducerConfig - ProducerConfig values: 
+	acks = 1
+	batch.size = 1048576
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 67108864
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 4194304
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.class = class org.apache.kafka.clients.producer.internals.DefaultPartitioner
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+
+22:49:43.917 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Cluster ID: JYR7EAkdQkiQDN9kFCIODw
+22:49:43.918 [main] INFO AppInfoParser - Kafka version: 3.2.1
+22:49:43.918 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+22:49:43.918 [main] INFO AppInfoParser - Kafka startTimeMs: 1777051183918
+22:49:43.922 [main] WARN AppInfoParser - Error registering AppInfo mbean
+javax.management.InstanceAlreadyExistsException: kafka.producer:type=app-info,id=mq-bench-kafka
+	at com.sun.jmx.mbeanserver.Repository.addMBean(Repository.java:436) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerWithRepository(DefaultMBeanServerInterceptor.java:1865) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerDynamicMBean(DefaultMBeanServerInterceptor.java:960) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerObject(DefaultMBeanServerInterceptor.java:895) ~[?:?]
+	at com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerMBean(DefaultMBeanServerInterceptor.java:320) ~[?:?]
+	at com.sun.jmx.mbeanserver.JmxMBeanServer.registerMBean(JmxMBeanServer.java:523) ~[?:?]
+	at org.apache.kafka.common.utils.AppInfoParser.registerAppInfo(AppInfoParser.java:64) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:433) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:289) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:316) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.<init>(KafkaProducer.java:301) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver.createProducer(KafkaBenchmarkDriver.java:109) ~[io.openmessaging.benchmark-driver-kafka-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.driver.BenchmarkDriver.lambda$createProducers$2(BenchmarkDriver.java:87) ~[io.openmessaging.benchmark-driver-api-0.0.1-SNAPSHOT.jar:?]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625) ~[?:?]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921) ~[?:?]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[?:?]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682) ~[?:?]
+	at io.openmessaging.benchmark.driver.BenchmarkDriver.createProducers(BenchmarkDriver.java:87) ~[io.openmessaging.benchmark-driver-api-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.worker.LocalWorker.createProducers(LocalWorker.java:134) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.WorkloadGenerator.createProducers(WorkloadGenerator.java:267) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.WorkloadGenerator.run(WorkloadGenerator.java:77) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.Benchmark.lambda$main$0(Benchmark.java:173) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at io.openmessaging.benchmark.Benchmark.lambda$main$1(Benchmark.java:153) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.TreeMap.forEach(TreeMap.java:1282) [?:?]
+	at io.openmessaging.benchmark.Benchmark.main(Benchmark.java:151) [io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+22:49:43.923 [main] INFO LocalWorker - Created 4 producers in 28.537209 ms
+22:49:43.923 [main] INFO WorkloadGenerator - Created 4 producers in 28.650333 ms
+22:49:43.923 [main] INFO WorkloadGenerator - Waiting for consumers to be ready
+22:49:43.937 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Cluster ID: JYR7EAkdQkiQDN9kFCIODw
+22:49:43.938 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-1 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.938 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-3 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.938 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-2 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.938 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-0 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.948 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-1 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.949 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-3 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.949 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-2 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.949 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-0 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.950 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-1 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.950 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-3 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.950 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-2 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.950 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-0 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.953 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-1 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.953 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-3 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.953 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-2 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.953 [kafka-producer-network-thread | mq-bench-kafka] INFO Metadata - [Producer clientId=mq-bench-kafka] Resetting the last seen epoch of partition test-topic-0000000-69hKCzY-0 to 0 since the associated topicId changed from null to IHUMCtQ2QpeuHt2Ck5BcKQ
+22:49:43.953 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 1, Received: 0
+22:49:45.958 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 4, Received: 0
+22:49:46.941 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Successfully joined group with generation Generation{generationId=1, memberId='mq-bench-kafka-a6005e44-f274-429c-8bb7-1c5de513ffa0', protocol='range'}
+22:49:46.944 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Finished assignment for group at generation 1: {mq-bench-kafka-a6005e44-f274-429c-8bb7-1c5de513ffa0=Assignment(partitions=[test-topic-0000000-69hKCzY-0, test-topic-0000000-69hKCzY-1, test-topic-0000000-69hKCzY-2, test-topic-0000000-69hKCzY-3])}
+22:49:46.948 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Successfully synced group in generation Generation{generationId=1, memberId='mq-bench-kafka-a6005e44-f274-429c-8bb7-1c5de513ffa0', protocol='range'}
+22:49:46.948 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Notifying assignor about the new Assignment(partitions=[test-topic-0000000-69hKCzY-0, test-topic-0000000-69hKCzY-1, test-topic-0000000-69hKCzY-2, test-topic-0000000-69hKCzY-3])
+22:49:46.950 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Adding newly assigned partitions: test-topic-0000000-69hKCzY-0, test-topic-0000000-69hKCzY-1, test-topic-0000000-69hKCzY-2, test-topic-0000000-69hKCzY-3
+22:49:46.958 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Found no committed offset for partition test-topic-0000000-69hKCzY-1
+22:49:46.958 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Found no committed offset for partition test-topic-0000000-69hKCzY-0
+22:49:46.958 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Found no committed offset for partition test-topic-0000000-69hKCzY-3
+22:49:46.958 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Found no committed offset for partition test-topic-0000000-69hKCzY-2
+22:49:46.967 [pool-3-thread-1] INFO SubscriptionState - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting offset for partition test-topic-0000000-69hKCzY-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+22:49:46.967 [pool-3-thread-1] INFO SubscriptionState - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting offset for partition test-topic-0000000-69hKCzY-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+22:49:46.968 [pool-3-thread-1] INFO SubscriptionState - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting offset for partition test-topic-0000000-69hKCzY-3 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+22:49:46.968 [pool-3-thread-1] INFO SubscriptionState - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting offset for partition test-topic-0000000-69hKCzY-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+22:49:47.959 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 4, Received: 4
+22:49:47.959 [main] INFO WorkloadGenerator - All consumers are ready
+22:49:47.982 [main] INFO WorkloadGenerator - ----- Starting warm-up traffic (1m) ------
+22:49:58.201 [main] INFO WorkloadGenerator - Pub rate 28494.8 msg/s / 27.8 MB/s | Pub err     0.0 err/s | Cons rate 28471.4 msg/s / 27.8 MB/s | Backlog:  0.2 K | Pub Latency (ms) avg:  3.1 - 50%:  3.1 - 99%:  6.2 - 99.9%:  8.6 - Max: 18.7 | Pub Delay Latency (us) avg: 30.6 - 50%: 22.0 - 99%: 85.0 - 99.9%: 306.0 - Max: 4486.0
+22:50:08.338 [main] INFO WorkloadGenerator - Pub rate 292141.8 msg/s / 285.3 MB/s | Pub err     0.0 err/s | Cons rate 289263.5 msg/s / 282.5 MB/s | Backlog: 29.4 K | Pub Latency (ms) avg:  6.8 - 50%:  3.8 - 99%: 84.1 - 99.9%: 121.6 - Max: 141.1 | Pub Delay Latency (us) avg:  9.4 - 50%:  5.0 - 99%: 21.0 - 99.9%: 1508.0 - Max: 5149.0
+22:50:18.515 [main] INFO WorkloadGenerator - Pub rate 314291.5 msg/s / 306.9 MB/s | Pub err     0.0 err/s | Cons rate 313593.9 msg/s / 306.2 MB/s | Backlog: 36.5 K | Pub Latency (ms) avg: 428.4 - 50%: 350.9 - 99%: 1302.3 - 99.9%: 1385.4 - Max: 1429.6 | Pub Delay Latency (us) avg: 155988.4 - 50%:  5.0 - 99%: 1095975.0 - 99.9%: 1123023.0 - Max: 1127511.0
+22:50:28.633 [main] INFO WorkloadGenerator - Pub rate 300932.2 msg/s / 293.9 MB/s | Pub err     0.0 err/s | Cons rate 300731.8 msg/s / 293.7 MB/s | Backlog: 38.5 K | Pub Latency (ms) avg: 205.1 - 50%: 76.9 - 99%: 834.2 - 99.9%: 966.7 - Max: 992.1 | Pub Delay Latency (us) avg: 40.5 - 50%:  5.0 - 99%: 681.0 - 99.9%: 6890.0 - Max: 9764.0
+22:50:38.826 [main] INFO WorkloadGenerator - Pub rate 310726.6 msg/s / 303.4 MB/s | Pub err     0.0 err/s | Cons rate 312119.5 msg/s / 304.8 MB/s | Backlog: 24.3 K | Pub Latency (ms) avg: 502.4 - 50%: 499.0 - 99%: 1215.6 - 99.9%: 1328.4 - Max: 1410.1 | Pub Delay Latency (us) avg: 605.1 - 50%:  5.0 - 99%: 9917.0 - 99.9%: 149549.0 - Max: 154696.0
+22:50:49.051 [main] INFO WorkloadGenerator - Pub rate 276740.9 msg/s / 270.3 MB/s | Pub err     0.0 err/s | Cons rate 279094.1 msg/s / 272.6 MB/s | Backlog:  0.3 K | Pub Latency (ms) avg: 308.7 - 50%: 224.8 - 99%: 1228.0 - 99.9%: 1373.7 - Max: 1445.1 | Pub Delay Latency (us) avg: 61.3 - 50%:  5.0 - 99%: 1816.0 - 99.9%: 8474.0 - Max: 10188.0
+22:50:49.284 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg: 287.9 - 50%: 154.0 - 95%: 918.0 - 99%: 1192.3 - 99.9%: 1363.5 - 99.99%: 1411.0 - Max: 1445.1 | Pub Delay (us)  avg: 32253.4 - 50%:  5.0 - 95%: 162450.0 - 99%: 1003907.0 - 99.9%: 1112071.0 - 99.99%: 1125511.0 - Max: 1127511.0
+22:50:50.028 [main] INFO WorkloadGenerator - ----- Starting benchmark traffic (5m)------
+22:51:00.232 [main] INFO WorkloadGenerator - Pub rate 274772.7 msg/s / 268.3 MB/s | Pub err     0.0 err/s | Cons rate 274772.4 msg/s / 268.3 MB/s | Backlog:  0.3 K | Pub Latency (ms) avg: 10.6 - 50%:  4.9 - 99%: 68.0 - 99.9%: 101.9 - Max: 118.8 | Pub Delay Latency (us) avg: 19.1 - 50%:  5.0 - 99%: 70.0 - 99.9%: 3133.0 - Max: 7038.0
+22:51:10.434 [main] INFO WorkloadGenerator - Pub rate 236229.1 msg/s / 230.7 MB/s | Pub err     0.0 err/s | Cons rate 236158.6 msg/s / 230.6 MB/s | Backlog:  1.0 K | Pub Latency (ms) avg: 25.9 - 50%:  4.9 - 99%: 301.2 - 99.9%: 359.1 - Max: 371.9 | Pub Delay Latency (us) avg: 45.4 - 50%:  5.0 - 99%: 694.0 - 99.9%: 9203.0 - Max: 15492.0
+22:51:20.646 [main] INFO WorkloadGenerator - Pub rate 171381.5 msg/s / 167.4 MB/s | Pub err     0.0 err/s | Cons rate 166313.4 msg/s / 162.4 MB/s | Backlog: 52.7 K | Pub Latency (ms) avg: 681.7 - 50%: 407.1 - 99%: 2347.7 - 99.9%: 2500.3 - Max: 2526.3 | Pub Delay Latency (us) avg: 24063.0 - 50%:  6.0 - 99%: 319057.0 - 99.9%: 414379.0 - Max: 426777.0
+22:51:30.889 [main] INFO WorkloadGenerator - Pub rate 133998.3 msg/s / 130.9 MB/s | Pub err     0.0 err/s | Cons rate 139145.4 msg/s / 135.9 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 482.7 - 50%:  5.2 - 99%: 2467.0 - 99.9%: 2548.3 - Max: 2577.1 | Pub Delay Latency (us) avg: 13240.7 - 50%:  9.0 - 99%: 284247.0 - 99.9%: 379999.0 - Max: 386013.0
+22:51:41.110 [main] INFO WorkloadGenerator - Pub rate 181755.4 msg/s / 177.5 MB/s | Pub err     0.0 err/s | Cons rate 181611.8 msg/s / 177.4 MB/s | Backlog:  1.4 K | Pub Latency (ms) avg:  3.6 - 50%:  3.4 - 99%:  9.6 - 99.9%: 48.7 - Max: 60.8 | Pub Delay Latency (us) avg:  7.6 - 50%:  7.0 - 99%: 12.0 - 99.9%: 457.0 - Max: 2324.0
+22:51:51.333 [main] INFO WorkloadGenerator - Pub rate 292833.3 msg/s / 286.0 MB/s | Pub err     0.0 err/s | Cons rate 292977.1 msg/s / 286.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 447.5 - 50%: 19.8 - 99%: 2503.9 - 99.9%: 2552.6 - Max: 2553.9 | Pub Delay Latency (us) avg: 176678.5 - 50%:  6.0 - 99%: 1267695.0 - 99.9%: 1295687.0 - Max: 1301999.0
+22:52:01.564 [main] INFO WorkloadGenerator - Pub rate 195919.2 msg/s / 191.3 MB/s | Pub err     0.0 err/s | Cons rate 195919.2 msg/s / 191.3 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 425.0 - 50%: 300.5 - 99%: 1528.0 - 99.9%: 1694.8 - Max: 1724.1 | Pub Delay Latency (us) avg: 16714.4 - 50%:  6.0 - 99%: 289209.0 - 99.9%: 315959.0 - Max: 323615.0
+22:52:11.703 [main] INFO WorkloadGenerator - Pub rate 246054.8 msg/s / 240.3 MB/s | Pub err     0.0 err/s | Cons rate 243554.8 msg/s / 237.8 MB/s | Backlog: 25.4 K | Pub Latency (ms) avg: 281.4 - 50%: 97.0 - 99%: 1317.6 - 99.9%: 1625.1 - Max: 1718.8 | Pub Delay Latency (us) avg: 1604.8 - 50%:  5.0 - 99%: 55271.0 - 99.9%: 91571.0 - Max: 98727.0
+22:52:21.940 [main] INFO WorkloadGenerator - Pub rate 181932.0 msg/s / 177.7 MB/s | Pub err     0.0 err/s | Cons rate 184408.9 msg/s / 180.1 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 685.5 - 50%: 379.4 - 99%: 2084.0 - 99.9%: 2270.6 - Max: 2329.0 | Pub Delay Latency (us) avg: 60544.9 - 50%:  9.0 - 99%: 577835.0 - 99.9%: 631387.0 - Max: 639215.0
+22:52:32.225 [main] INFO WorkloadGenerator - Pub rate 201314.2 msg/s / 196.6 MB/s | Pub err     0.0 err/s | Cons rate 178059.1 msg/s / 173.9 MB/s | Backlog: 239.3 K | Pub Latency (ms) avg: 113.4 - 50%: 10.7 - 99%: 534.6 - 99.9%: 586.3 - Max: 602.5 | Pub Delay Latency (us) avg:  9.8 - 50%:  6.0 - 99%: 19.0 - 99.9%: 1325.0 - Max: 5884.0
+22:52:42.406 [main] INFO WorkloadGenerator - Pub rate 181095.9 msg/s / 176.9 MB/s | Pub err     0.0 err/s | Cons rate 172513.1 msg/s / 168.5 MB/s | Backlog: 326.6 K | Pub Latency (ms) avg: 712.1 - 50%: 382.5 - 99%: 3348.1 - 99.9%: 3446.8 - Max: 3491.6 | Pub Delay Latency (us) avg: 23892.6 - 50%:  6.0 - 99%: 407077.0 - 99.9%: 526467.0 - Max: 544559.0
+22:52:52.655 [main] INFO WorkloadGenerator - Pub rate 87942.2 msg/s / 85.9 MB/s | Pub err     0.0 err/s | Cons rate 119804.0 msg/s / 117.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 958.1 - 50%: 908.9 - 99%: 2507.8 - 99.9%: 2805.3 - Max: 2815.2 | Pub Delay Latency (us) avg: 76644.8 - 50%: 15.0 - 99%: 743763.0 - 99.9%: 796651.0 - Max: 802059.0
+22:53:02.846 [main] INFO WorkloadGenerator - Pub rate 115884.9 msg/s / 113.2 MB/s | Pub err     0.0 err/s | Cons rate 115581.4 msg/s / 112.9 MB/s | Backlog:  3.1 K | Pub Latency (ms) avg: 57.5 - 50%:  3.6 - 99%: 3078.9 - 99.9%: 3111.0 - Max: 3118.0 | Pub Delay Latency (us) avg: 71.8 - 50%:  6.0 - 99%: 2285.0 - 99.9%: 10805.0 - Max: 24301.0
+22:53:13.088 [main] INFO WorkloadGenerator - Pub rate 55159.8 msg/s / 53.9 MB/s | Pub err     0.0 err/s | Cons rate 55461.9 msg/s / 54.2 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg: 1352.9 - 50%: 643.3 - 99%: 3178.6 - 99.9%: 3208.4 - Max: 3215.7 | Pub Delay Latency (us) avg: 494005.9 - 50%: 32.0 - 99%: 2060023.0 - 99.9%: 2078743.0 - Max: 2080895.0
+22:53:23.315 [main] INFO WorkloadGenerator - Pub rate 186233.6 msg/s / 181.9 MB/s | Pub err     0.0 err/s | Cons rate 186183.8 msg/s / 181.8 MB/s | Backlog:  0.5 K | Pub Latency (ms) avg:  4.0 - 50%:  3.4 - 99%: 26.6 - 99.9%: 50.9 - Max: 55.8 | Pub Delay Latency (us) avg: 65.4 - 50%:  5.0 - 99%: 481.0 - 99.9%: 14277.0 - Max: 18555.0
+22:53:33.539 [main] INFO WorkloadGenerator - Pub rate 468520.0 msg/s / 457.5 MB/s | Pub err     0.0 err/s | Cons rate 356029.0 msg/s / 347.7 MB/s | Backlog: 1149.6 K | Pub Latency (ms) avg: 249.2 - 50%: 48.8 - 99%: 1378.5 - 99.9%: 1686.0 - Max: 1698.0 | Pub Delay Latency (us) avg: 90741.6 - 50%:  5.0 - 99%: 1218575.0 - 99.9%: 1237895.0 - Max: 1239887.0
+22:53:43.671 [main] INFO WorkloadGenerator - Pub rate     1.9 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate 113350.0 msg/s / 110.7 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.4 - 50%:  6.3 - 99%:  8.0 - 99.9%:  8.0 - Max:  8.0 | Pub Delay Latency (us) avg: 3453.1 - 50%: 3659.0 - 99%: 5055.0 - 99.9%: 5055.0 - Max: 5055.0
+22:53:53.904 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.4 - 50%:  6.3 - 99%:  9.1 - 99.9%:  9.1 - Max:  9.1 | Pub Delay Latency (us) avg: 3589.9 - 50%: 4800.0 - 99%: 5043.0 - 99.9%: 5043.0 - Max: 5043.0
+22:54:04.100 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.3 - 50%:  6.3 - 99%:  6.6 - 99.9%:  6.6 - Max:  6.6 | Pub Delay Latency (us) avg: 3321.2 - 50%: 4669.0 - 99%: 5039.0 - 99.9%: 5039.0 - Max: 5039.0
+22:54:14.277 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.0 - 50%:  6.1 - 99%:  6.6 - 99.9%:  6.6 - Max:  6.6 | Pub Delay Latency (us) avg: 3288.5 - 50%: 3908.0 - 99%: 5060.0 - 99.9%: 5060.0 - Max: 5060.0
+22:54:24.502 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.3 - 50%:  6.3 - 99%:  6.8 - 99.9%:  6.8 - Max:  6.8 | Pub Delay Latency (us) avg: 3712.1 - 50%: 5019.0 - 99%: 5053.0 - 99.9%: 5053.0 - Max: 5053.0
+22:54:34.578 [main] INFO WorkloadGenerator - Pub rate     2.0 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.0 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.3 - 50%:  6.1 - 99%:  6.7 - 99.9%:  6.7 - Max:  6.7 | Pub Delay Latency (us) avg: 2518.0 - 50%: 1695.0 - 99%: 5049.0 - 99.9%: 5049.0 - Max: 5049.0
+22:54:43.773 [kafka-admin-client-thread | mq-bench-kafka] INFO NetworkClient - [AdminClient clientId=mq-bench-kafka] Node -1 disconnected.
+22:54:44.784 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.4 - 50%:  6.4 - 99%:  7.2 - 99.9%:  7.2 - Max:  7.2 | Pub Delay Latency (us) avg: 3219.9 - 50%: 3316.0 - 99%: 5045.0 - 99.9%: 5045.0 - Max: 5045.0
+22:54:55.060 [main] INFO WorkloadGenerator - Pub rate     2.0 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.0 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.6 - 50%:  6.6 - 99%:  7.2 - 99.9%:  7.2 - Max:  7.2 | Pub Delay Latency (us) avg: 3547.9 - 50%: 4429.0 - 99%: 5052.0 - 99.9%: 5052.0 - Max: 5052.0
+22:55:05.186 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.5 - 50%:  6.5 - 99%:  6.9 - 99.9%:  6.9 - Max:  6.9 | Pub Delay Latency (us) avg: 2711.5 - 50%: 2538.0 - 99%: 5061.0 - 99.9%: 5061.0 - Max: 5061.0
+22:55:15.291 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.4 - 50%:  6.5 - 99%:  9.0 - 99.9%:  9.0 - Max:  9.0 | Pub Delay Latency (us) avg: 3052.0 - 50%: 3890.0 - 99%: 5052.0 - 99.9%: 5052.0 - Max: 5052.0
+22:55:25.398 [main] INFO WorkloadGenerator - Pub rate     2.4 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.4 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.5 - 50%:  6.6 - 99%:  6.8 - 99.9%:  6.8 - Max:  6.8 | Pub Delay Latency (us) avg: 3400.2 - 50%: 4453.0 - 99%: 5035.0 - 99.9%: 5035.0 - Max: 5035.0
+22:55:35.538 [main] INFO WorkloadGenerator - Pub rate     2.1 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.1 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.5 - 50%:  6.6 - 99%:  6.9 - 99.9%:  6.9 - Max:  6.9 | Pub Delay Latency (us) avg: 2812.3 - 50%: 2800.0 - 99%: 5030.0 - 99.9%: 5030.0 - Max: 5030.0
+22:55:45.562 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.9 - 50%:  6.4 - 99%: 15.7 - 99.9%: 15.7 - Max: 15.7 | Pub Delay Latency (us) avg: 3463.0 - 50%: 4305.0 - 99%: 5038.0 - 99.9%: 5038.0 - Max: 5038.0
+22:55:55.582 [main] INFO WorkloadGenerator - Pub rate     2.2 msg/s /  0.0 MB/s | Pub err     0.0 err/s | Cons rate     2.2 msg/s /  0.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  6.2 - 50%:  6.3 - 99%:  6.8 - 99.9%:  6.8 - Max:  6.8 | Pub Delay Latency (us) avg: 3186.5 - 50%: 4176.0 - 99%: 5052.0 - 99.9%: 5052.0 - Max: 5052.0
+22:55:55.860 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg: 322.8 - 50%:  9.0 - 95%: 1648.0 - 99%: 2954.4 - 99.9%: 3290.5 - 99.99%: 3417.1 - Max: 3491.6 | Pub Delay (us)  avg: 47320.7 - 50%:  6.0 - 95%: 318937.0 - 99%: 1132423.0 - 99.9%: 1991855.0 - 99.99%: 2067351.0 - Max: 2080895.0
+22:55:56.842 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.845 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.845 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.845 [main] INFO Metrics - Metrics reporters closed
+22:55:56.845 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.845 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.846 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.846 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.846 [main] INFO Metrics - Metrics reporters closed
+22:55:56.846 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.846 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.847 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.847 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.847 [main] INFO Metrics - Metrics reporters closed
+22:55:56.847 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.847 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.848 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.848 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.848 [main] INFO Metrics - Metrics reporters closed
+22:55:56.848 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.856 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Revoke previously assigned partitions test-topic-0000000-69hKCzY-0, test-topic-0000000-69hKCzY-1, test-topic-0000000-69hKCzY-2, test-topic-0000000-69hKCzY-3
+22:55:56.856 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Member mq-bench-kafka-a6005e44-f274-429c-8bb7-1c5de513ffa0 sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null) due to the consumer is being closed
+22:55:56.857 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Resetting generation and member id due to: consumer pro-actively leaving the group
+22:55:56.857 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka, groupId=sub-000-SOM3E0w] Request joining group due to: consumer pro-actively leaving the group
+22:55:56.859 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.859 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.859 [main] INFO Metrics - Metrics reporters closed
+22:55:56.859 [main] INFO AppInfoParser - App info kafka.consumer for mq-bench-kafka unregistered
+22:55:56.860 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.860 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.860 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.860 [main] INFO Metrics - Metrics reporters closed
+22:55:56.860 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.860 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.860 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.860 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.860 [main] INFO Metrics - Metrics reporters closed
+22:55:56.860 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.860 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.860 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.860 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.860 [main] INFO Metrics - Metrics reporters closed
+22:55:56.860 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.860 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+22:55:56.860 [main] INFO Metrics - Metrics scheduler closed
+22:55:56.860 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.860 [main] INFO Metrics - Metrics reporters closed
+22:55:56.861 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka unregistered
+22:55:56.861 [kafka-admin-client-thread | mq-bench-kafka] INFO AppInfoParser - App info kafka.admin.client for mq-bench-kafka unregistered
+22:55:56.861 [kafka-admin-client-thread | mq-bench-kafka] INFO Metrics - Metrics scheduler closed
+22:55:56.861 [kafka-admin-client-thread | mq-bench-kafka] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+22:55:56.861 [kafka-admin-client-thread | mq-bench-kafka] INFO Metrics - Metrics reporters closed
+22:55:56.862 [main] INFO Benchmark - Writing test result into mpmc-4p4c-null-2026-04-24-22-55-56.json
+22:55:57.239 [local-worker-1-3] ERROR LocalWorker - Got error
+java.lang.IllegalStateException: Cannot perform operation after producer has been closed
+	at org.apache.kafka.clients.producer.KafkaProducer.throwIfProducerClosed(KafkaProducer.java:919) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.doSend(KafkaProducer.java:928) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.send(KafkaProducer.java:912) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkProducer.sendAsync(KafkaBenchmarkProducer.java:52) ~[io.openmessaging.benchmark-driver-kafka-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.worker.MessageProducer.sendMessage(MessageProducer.java:46) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.worker.LocalWorker.lambda$submitProducersToExecutor$6(LocalWorker.java:206) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at io.openmessaging.benchmark.worker.LocalWorker.lambda$submitProducersToExecutor$7(LocalWorker.java:204) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) [?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [io.netty-netty-all-4.1.65.Final.jar:4.1.65.Final]
+	at java.lang.Thread.run(Thread.java:840) [?:?]
+22:55:57.244 [local-worker-1-4] ERROR LocalWorker - Got error
+java.lang.IllegalStateException: Cannot perform operation after producer has been closed
+	at org.apache.kafka.clients.producer.KafkaProducer.throwIfProducerClosed(KafkaProducer.java:919) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.doSend(KafkaProducer.java:928) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at org.apache.kafka.clients.producer.KafkaProducer.send(KafkaProducer.java:912) ~[org.apache.kafka-kafka-clients-3.2.1.jar:?]
+	at io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkProducer.sendAsync(KafkaBenchmarkProducer.java:52) ~[io.openmessaging.benchmark-driver-kafka-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.worker.MessageProducer.sendMessage(MessageProducer.java:46) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at io.openmessaging.benchmark.worker.LocalWorker.lambda$submitProducersToExecutor$6(LocalWorker.java:206) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at io.openmessaging.benchmark.worker.LocalWorker.lambda$submitProducersToExecutor$7(LocalWorker.java:204) ~[io.openmessaging.benchmark-benchmark-framework-0.0.1-SNAPSHOT.jar:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) [?:?]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [io.netty-netty-all-4.1.65.Final.jar:4.1.65.Final]
+	at java.lang.Thread.run(Thread.java:840) [?:?]

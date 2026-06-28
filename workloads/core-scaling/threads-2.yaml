@@ -1,0 +1,25 @@
+# workloads/core-scaling/threads-2.yaml
+# Thread-count scaling experiment: 2 producer thread(s), 2 consumer thread(s).
+# On macOS M1, threads map to cores when the OS scheduler co-operates.
+# Increasing threads reveals whether each broker can exploit parallelism.
+#
+# Expected behaviour:
+#   Kafka:    near-linear scaling up to ~8 threads (partition-level parallelism)
+#   RabbitMQ: sub-linear scaling (single-threaded queue core is a bottleneck)
+
+name: core-scaling-2t
+
+topics: 1
+partitionsPerTopic: 2
+messageSize: 1024
+
+producerRate: 0
+
+producersPerTopic: 2
+useRandomizedPayloads: true
+randomizedPayloadPoolSize: 1000
+subscriptionsPerTopic: 2
+consumerPerSubscription: 1
+
+testDurationMinutes: 5
+warmupDurationMinutes: 1

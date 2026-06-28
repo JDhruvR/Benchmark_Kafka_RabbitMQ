@@ -1,0 +1,28 @@
+# configs/kafka_persistent.yaml
+driverClass: io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver
+
+replicationFactor: 1
+
+topicConfig: |
+  min.insync.replicas=1
+  flush.messages=1
+  flush.ms=1
+
+commonConfig: |
+  bootstrap.servers=localhost:9092
+  client.id=mq-bench-kafka-persist
+
+producerConfig: |
+  acks=all
+  linger.ms=5
+  batch.size=1048576
+  compression.type=none
+  max.request.size=4194304
+  buffer.memory=67108864
+
+consumerConfig: |
+  auto.offset.reset=earliest
+  enable.auto.commit=false
+  fetch.min.bytes=1
+  fetch.max.wait.ms=500
+  max.partition.fetch.bytes=10485760

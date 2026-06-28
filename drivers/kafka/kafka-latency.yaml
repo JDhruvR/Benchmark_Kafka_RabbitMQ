@@ -1,0 +1,35 @@
+# drivers/kafka/kafka-latency.yaml
+# Kafka driver tuned for MINIMUM LATENCY.
+# Key differences from kafka-throughput.yaml:
+#   linger.ms=0           — send immediately, no batching delay
+#   batch.size=16384      — small batches
+#   compression.type=none — no compression overhead
+#   acks=1                — still leader-ack for fair comparison
+#
+# With linger.ms=0, Kafka's median latency drops to ~1–5 ms, reducing
+# batching delay and isolating protocol/runtime overhead against RabbitMQ.
+
+driverClass: io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver
+
+replicationFactor: 1
+
+topicConfig: |
+  min.insync.replicas=1
+
+commonConfig: |
+  bootstrap.servers=localhost:9092
+  client.id=mq-bench-kafka-lat
+
+producerConfig: |
+  acks=1
+  linger.ms=0
+  batch.size=16384
+  compression.type=none
+  max.request.size=4194304
+
+consumerConfig: |
+  auto.offset.reset=earliest
+  enable.auto.commit=false
+  fetch.min.bytes=1
+  fetch.max.wait.ms=10
+  max.partition.fetch.bytes=1048576

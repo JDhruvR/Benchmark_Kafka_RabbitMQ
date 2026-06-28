@@ -1,0 +1,21 @@
+# workloads/spsc/latency-3mbps.yaml
+# Single Producer × Single Consumer — latency at controlled 3 MBps load.
+# Message size: 32 KB.  Events/sec: 96  (= 3 MBps)
+# Matches the original paper's latency experiment methodology exactly.
+
+name: spsc-latency-3mbps
+
+topics: 1
+partitionsPerTopic: 1
+messageSize: 32768
+
+producerRate: 96
+
+producersPerTopic: 1
+useRandomizedPayloads: true
+randomizedPayloadPoolSize: 1000
+subscriptionsPerTopic: 1
+consumerPerSubscription: 1
+
+testDurationMinutes: 5
+warmupDurationMinutes: 1

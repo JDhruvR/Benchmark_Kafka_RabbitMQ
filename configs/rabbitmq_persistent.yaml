@@ -1,0 +1,13 @@
+# configs/rabbitmq_persistent.yaml
+name: RabbitMQ-Persistent
+driverClass: io.openmessaging.benchmark.driver.rabbitmq.RabbitMqBenchmarkDriver
+
+producerCreationDelay: 100
+producerCreationBatchSize: 5
+consumerCreationDelay: 100
+consumerCreationBatchSize: 5
+
+amqpUris:
+  - amqp://localhost
+messagePersistence: true
+queueType: QUORUM

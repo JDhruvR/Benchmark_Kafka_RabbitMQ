@@ -1,0 +1,22 @@
+# workloads/spsc/throughput-10kb.yaml
+# Single Producer × Single Consumer — throughput sweep at 10kb message size.
+# producerRate: 0 tells OMB to ramp up until the broker saturates (max-rate test).
+# Duration: 5 min warmup-free run (300 s), matching the original paper.
+
+name: spsc-throughput-10kb
+
+topics: 1
+partitionsPerTopic: 1
+messageSize: 10240
+
+# 0 = find maximum sustainable rate
+producerRate: 0
+
+producersPerTopic: 1
+useRandomizedPayloads: true
+randomizedPayloadPoolSize: 1000
+subscriptionsPerTopic: 1
+consumerPerSubscription: 1
+
+testDurationMinutes: 5
+warmupDurationMinutes: 1

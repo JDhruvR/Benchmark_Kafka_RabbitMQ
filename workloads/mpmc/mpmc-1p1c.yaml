@@ -1,0 +1,20 @@
+# workloads/mpmc/mpmc-1p1c.yaml
+# 1 Producer × 1 Consumer — MPMC baseline experiment.
+# Uses 1 partition to ensure simple assignment and match SPSC baseline.
+name: mpmc-1p1c
+
+topics: 1
+partitionsPerTopic: 1
+messageSize: 1024
+
+# 0 = find max sustainable rate
+producerRate: 0
+
+producersPerTopic: 1
+useRandomizedPayloads: true
+randomizedPayloadPoolSize: 1000
+subscriptionsPerTopic: 1
+consumerPerSubscription: 1
+
+testDurationMinutes: 5
+warmupDurationMinutes: 1

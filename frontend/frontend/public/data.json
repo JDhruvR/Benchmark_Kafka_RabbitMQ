@@ -1,0 +1,18 @@
+{
+  "throughput": {
+    "kafka": [],
+    "rabbitmq": []
+  },
+  "latency": {
+    "kafka": [],
+    "rabbitmq": []
+  },
+  "mpmc": {
+    "kafka": [],
+    "rabbitmq": []
+  },
+  "core_scaling": {
+    "kafka": [],
+    "rabbitmq": []
+  }
+}

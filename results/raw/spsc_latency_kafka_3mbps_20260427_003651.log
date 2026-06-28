@@ -1,0 +1,384 @@
+00:36:51.829 [main] INFO Benchmark - Starting benchmark with config: {
+  "drivers" : [ "/Users/rakshith/Desktop/mq-benchmark/drivers/kafka/kafka-latency.yaml" ],
+  "workers" : null,
+  "workersFile" : null,
+  "workloads" : [ "/Users/rakshith/Desktop/mq-benchmark/workloads/spsc/latency-3mbps.yaml" ],
+  "output" : null
+}
+00:36:51.841 [main] INFO Benchmark - Workloads: {
+  "latency-3mbps" : {
+    "name" : "spsc-latency-3mbps",
+    "topics" : 1,
+    "partitionsPerTopic" : 1,
+    "keyDistributor" : "NO_KEY",
+    "messageSize" : 32768,
+    "useRandomizedPayloads" : true,
+    "randomBytesRatio" : 0.0,
+    "randomizedPayloadPoolSize" : 1000,
+    "payloadFile" : null,
+    "subscriptionsPerTopic" : 1,
+    "producersPerTopic" : 1,
+    "consumerPerSubscription" : 1,
+    "producerRate" : 96,
+    "consumerBacklogSizeGB" : 0,
+    "backlogDrainRatio" : 1.0,
+    "testDurationMinutes" : 5,
+    "warmupDurationMinutes" : 1
+  }
+}
+00:36:51.852 [main] INFO Benchmark - --------------- WORKLOAD : spsc-latency-3mbps --- DRIVER : null---------------
+00:36:52.789 [main] INFO LocalWorker - Driver: {
+  "name" : null,
+  "driverClass" : "io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver"
+}
+00:36:52.800 [main] INFO AdminClientConfig - AdminClientConfig values: 
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka-lat
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+00:36:52.822 [main] INFO AppInfoParser - Kafka version: 3.2.1
+00:36:52.822 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+00:36:52.822 [main] INFO AppInfoParser - Kafka startTimeMs: 1777230412822
+00:36:52.990 [main] INFO LocalWorker - Created 1 topics in 166.983333 ms
+00:36:52.992 [main] INFO WorkloadGenerator - Created 1 topics in 168.664583 ms
+00:36:52.997 [main] INFO ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka-lat
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 10
+	fetch.min.bytes = 1
+	group.id = sub-000-rsqLKnw
+	group.instance.id = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.ByteArrayDeserializer
+
+00:36:53.014 [main] INFO AppInfoParser - Kafka version: 3.2.1
+00:36:53.014 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+00:36:53.014 [main] INFO AppInfoParser - Kafka startTimeMs: 1777230413014
+00:36:53.014 [main] INFO KafkaConsumer - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Subscribed to topic(s): test-topic-0000000-ZxOsWjI
+00:36:53.016 [main] INFO LocalWorker - Created 1 consumers in 23.354792 ms
+00:36:53.016 [main] INFO WorkloadGenerator - Created 1 consumers in 23.47525 ms
+00:36:53.018 [main] INFO ProducerConfig - Idempotence will be disabled because acks is set to 1, not set to 'all'.
+00:36:53.019 [main] INFO ProducerConfig - ProducerConfig values: 
+	acks = 1
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = mq-bench-kafka-lat
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = false
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 4194304
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.class = class org.apache.kafka.clients.producer.internals.DefaultPartitioner
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.ByteArraySerializer
+
+00:36:53.021 [pool-3-thread-1] INFO Metadata - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Resetting the last seen epoch of partition test-topic-0000000-ZxOsWjI-0 to 0 since the associated topicId changed from null to 7l1_rmgCTiOFUYOwLvBS8A
+00:36:53.022 [pool-3-thread-1] INFO Metadata - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Cluster ID: JYR7EAkdQkiQDN9kFCIODw
+00:36:53.022 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+00:36:53.023 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] (Re-)joining group
+00:36:53.029 [main] INFO AppInfoParser - Kafka version: 3.2.1
+00:36:53.029 [main] INFO AppInfoParser - Kafka commitId: b172a0a94f4ebb9f
+00:36:53.029 [main] INFO AppInfoParser - Kafka startTimeMs: 1777230413029
+00:36:53.030 [main] INFO LocalWorker - Created 1 producers in 14.027958 ms
+00:36:53.030 [main] INFO WorkloadGenerator - Created 1 producers in 14.212417 ms
+00:36:53.030 [main] INFO WorkloadGenerator - Waiting for consumers to be ready
+00:36:53.031 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Request joining group due to: need to re-join with the given member-id: mq-bench-kafka-lat-9fedf2e9-b717-41c1-9d91-fd9b4ff3da92
+00:36:53.031 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Request joining group due to: rebalance failed due to 'The group member needs to have a valid member id before actually entering a consumer group.' (MemberIdRequiredException)
+00:36:53.031 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] (Re-)joining group
+00:36:53.032 [kafka-producer-network-thread | mq-bench-kafka-lat] INFO Metadata - [Producer clientId=mq-bench-kafka-lat] Cluster ID: JYR7EAkdQkiQDN9kFCIODw
+00:36:53.034 [kafka-producer-network-thread | mq-bench-kafka-lat] INFO Metadata - [Producer clientId=mq-bench-kafka-lat] Resetting the last seen epoch of partition test-topic-0000000-ZxOsWjI-0 to 0 since the associated topicId changed from null to 7l1_rmgCTiOFUYOwLvBS8A
+00:36:53.039 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 0, Received: 0
+00:36:55.043 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 1, Received: 0
+00:36:56.049 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Successfully joined group with generation Generation{generationId=1, memberId='mq-bench-kafka-lat-9fedf2e9-b717-41c1-9d91-fd9b4ff3da92', protocol='range'}
+00:36:56.052 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Finished assignment for group at generation 1: {mq-bench-kafka-lat-9fedf2e9-b717-41c1-9d91-fd9b4ff3da92=Assignment(partitions=[test-topic-0000000-ZxOsWjI-0])}
+00:36:56.058 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Successfully synced group in generation Generation{generationId=1, memberId='mq-bench-kafka-lat-9fedf2e9-b717-41c1-9d91-fd9b4ff3da92', protocol='range'}
+00:36:56.059 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Notifying assignor about the new Assignment(partitions=[test-topic-0000000-ZxOsWjI-0])
+00:36:56.061 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Adding newly assigned partitions: test-topic-0000000-ZxOsWjI-0
+00:36:56.069 [pool-3-thread-1] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Found no committed offset for partition test-topic-0000000-ZxOsWjI-0
+00:36:56.078 [pool-3-thread-1] INFO SubscriptionState - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Resetting offset for partition test-topic-0000000-ZxOsWjI-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+00:36:57.044 [main] INFO WorkloadGenerator - Waiting for topics to be ready -- Sent: 1, Received: 1
+00:36:57.045 [main] INFO WorkloadGenerator - All consumers are ready
+00:36:57.074 [main] INFO WorkloadGenerator - ----- Starting warm-up traffic (1m) ------
+00:37:07.233 [main] INFO WorkloadGenerator - Pub rate    94.6 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    94.7 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.8 - 50%:  0.8 - 99%:  1.9 - 99.9%: 12.5 - Max: 12.5 | Pub Delay Latency (us) avg: 1843.2 - 50%: 2074.0 - 99%: 2554.0 - 99.9%: 8160.0 - Max: 8160.0
+00:37:17.386 [main] INFO WorkloadGenerator - Pub rate    96.2 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.2 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.7 - 50%:  0.6 - 99%:  1.9 - 99.9%:  4.3 - Max:  4.3 | Pub Delay Latency (us) avg: 1807.1 - 50%: 2082.0 - 99%: 2576.0 - 99.9%: 2859.0 - Max: 2859.0
+00:37:27.406 [main] INFO WorkloadGenerator - Pub rate    97.1 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    97.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.7 - 50%:  0.6 - 99%:  2.4 - 99.9%: 10.1 - Max: 10.1 | Pub Delay Latency (us) avg: 1802.4 - 50%: 2081.0 - 99%: 2569.0 - 99.9%: 2594.0 - Max: 2594.0
+00:37:37.424 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.9 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.7 - 50%:  0.5 - 99%:  2.8 - 99.9%: 18.8 - Max: 18.8 | Pub Delay Latency (us) avg: 1795.6 - 50%: 2081.0 - 99%: 2604.0 - 99.9%: 7303.0 - Max: 7303.0
+00:37:47.441 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.8 - 50%:  0.6 - 99%:  2.9 - 99.9%: 12.7 - Max: 12.7 | Pub Delay Latency (us) avg: 1809.8 - 50%: 2082.0 - 99%: 2599.0 - 99.9%: 7281.0 - Max: 7281.0
+00:37:57.568 [main] INFO WorkloadGenerator - Pub rate    94.9 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    94.9 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.0 - 50%:  1.0 - 99%:  3.8 - 99.9%: 14.8 - Max: 14.8 | Pub Delay Latency (us) avg: 1850.2 - 50%: 2078.0 - 99%: 2608.0 - 99.9%: 12122.0 - Max: 12122.0
+00:37:57.750 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg:  0.8 - 50%:  0.7 - 95%:  1.3 - 99%:  2.6 - 99.9%:  8.8 - 99.99%: 18.8 - Max: 18.8 | Pub Delay (us)  avg: 1818.6 - 50%: 2079.0 - 95%: 2503.0 - 99%: 2590.0 - 99.9%: 7281.0 - 99.99%: 12122.0 - Max: 12122.0
+00:37:58.330 [main] INFO WorkloadGenerator - ----- Starting benchmark traffic (5m)------
+00:38:08.499 [main] INFO WorkloadGenerator - Pub rate   102.9 msg/s /  3.2 MB/s | Pub err     0.0 err/s | Cons rate   102.9 msg/s /  3.2 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  1.0 - 50%:  1.0 - 99%:  2.6 - 99.9%:  4.2 - Max:  4.8 | Pub Delay Latency (us) avg: 1822.9 - 50%: 2078.0 - 99%: 2555.0 - 99.9%: 4518.0 - Max: 4518.0
+00:38:18.654 [main] INFO WorkloadGenerator - Pub rate    96.2 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.9 - 50%:  1.0 - 99%:  2.3 - 99.9%:  4.5 - Max:  4.5 | Pub Delay Latency (us) avg: 1846.1 - 50%: 2080.0 - 99%: 2572.0 - 99.9%: 6901.0 - Max: 6901.0
+00:38:28.838 [main] INFO WorkloadGenerator - Pub rate    95.7 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.8 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.8 - 50%:  0.8 - 99%:  2.3 - 99.9%:  3.3 - Max:  3.3 | Pub Delay Latency (us) avg: 1819.5 - 50%: 2082.0 - 99%: 2563.0 - 99.9%: 2605.0 - Max: 2605.0
+00:38:38.979 [main] INFO WorkloadGenerator - Pub rate    96.2 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.2 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.8 - 50%:  0.7 - 99%:  2.6 - 99.9%:  3.8 - Max:  3.8 | Pub Delay Latency (us) avg: 1823.4 - 50%: 2083.0 - 99%: 2589.0 - 99.9%: 3778.0 - Max: 3778.0
+00:38:49.177 [main] INFO WorkloadGenerator - Pub rate    95.5 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.5 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  2.0 - 99.9%:  6.9 - Max:  6.9 | Pub Delay Latency (us) avg: 1966.3 - 50%: 2087.0 - 99%: 2489.0 - 99.9%: 3199.0 - Max: 3199.0
+00:38:59.350 [main] INFO WorkloadGenerator - Pub rate    96.2 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.2 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.9 - 99.9%:  5.2 - Max:  5.2 | Pub Delay Latency (us) avg: 1911.8 - 50%: 2086.0 - 99%: 2547.0 - 99.9%: 2798.0 - Max: 2798.0
+00:39:09.583 [main] INFO WorkloadGenerator - Pub rate    95.5 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.5 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.5 - 99%:  1.9 - 99.9%: 19.2 - Max: 19.2 | Pub Delay Latency (us) avg: 1861.9 - 50%: 2088.0 - 99%: 2583.0 - 99.9%: 2613.0 - Max: 2613.0
+00:39:19.702 [main] INFO WorkloadGenerator - Pub rate    97.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    97.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.5 - 50%:  0.5 - 99%:  1.9 - 99.9%:  4.2 - Max:  4.2 | Pub Delay Latency (us) avg: 1815.4 - 50%: 2086.0 - 99%: 2596.0 - 99.9%: 2638.0 - Max: 2638.0
+00:39:29.931 [main] INFO WorkloadGenerator - Pub rate    95.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.5 - 50%:  0.5 - 99%:  1.8 - 99.9%:  7.3 - Max:  7.3 | Pub Delay Latency (us) avg: 1842.9 - 50%: 2087.0 - 99%: 2587.0 - 99.9%: 2631.0 - Max: 2631.0
+00:39:40.107 [main] INFO WorkloadGenerator - Pub rate    96.5 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.5 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.5 - 50%:  0.5 - 99%:  2.0 - 99.9%:  4.2 - Max:  4.2 | Pub Delay Latency (us) avg: 1814.9 - 50%: 2086.0 - 99%: 2587.0 - 99.9%: 2629.0 - Max: 2629.0
+00:39:50.281 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.5 - 50%:  0.5 - 99%:  1.7 - 99.9%:  3.8 - Max:  3.8 | Pub Delay Latency (us) avg: 1825.9 - 50%: 2087.0 - 99%: 2606.0 - 99.9%: 2639.0 - Max: 2639.0
+00:40:00.482 [main] INFO WorkloadGenerator - Pub rate    95.7 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.7 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.5 - 50%:  0.5 - 99%:  1.5 - 99.9%:  2.9 - Max:  2.9 | Pub Delay Latency (us) avg: 1903.0 - 50%: 2088.0 - 99%: 2586.0 - 99.9%: 2923.0 - Max: 2923.0
+00:40:10.699 [main] INFO WorkloadGenerator - Pub rate    95.9 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.9 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.9 - 99.9%:  4.0 - Max:  4.0 | Pub Delay Latency (us) avg: 1956.3 - 50%: 2088.0 - 99%: 2509.0 - 99.9%: 2589.0 - Max: 2589.0
+00:40:20.906 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  2.2 - 99.9%:  5.4 - Max:  5.4 | Pub Delay Latency (us) avg: 1938.5 - 50%: 2087.0 - 99%: 2564.0 - 99.9%: 2791.0 - Max: 2791.0
+00:40:31.140 [main] INFO WorkloadGenerator - Pub rate    95.9 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.9 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.6 - 99.9%: 10.4 - Max: 10.4 | Pub Delay Latency (us) avg: 1925.8 - 50%: 2087.0 - 99%: 2542.0 - 99.9%: 2619.0 - Max: 2619.0
+00:40:41.358 [main] INFO WorkloadGenerator - Pub rate    96.1 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.7 - 99.9%:  4.8 - Max:  4.8 | Pub Delay Latency (us) avg: 1932.9 - 50%: 2087.0 - 99%: 2559.0 - 99.9%: 2582.0 - Max: 2582.0
+00:40:51.568 [main] INFO WorkloadGenerator - Pub rate    96.1 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.8 - 99.9%:  4.5 - Max:  4.5 | Pub Delay Latency (us) avg: 1938.5 - 50%: 2087.0 - 99%: 2582.0 - 99.9%: 2609.0 - Max: 2609.0
+00:41:01.772 [main] INFO WorkloadGenerator - Pub rate    95.9 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.9 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  2.4 - 99.9%:  4.4 - Max:  4.4 | Pub Delay Latency (us) avg: 1931.3 - 50%: 2086.0 - 99%: 2590.0 - 99.9%: 2634.0 - Max: 2634.0
+00:41:12.004 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.9 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.8 - 99.9%:  3.7 - Max:  3.7 | Pub Delay Latency (us) avg: 1949.0 - 50%: 2087.0 - 99%: 2517.0 - 99.9%: 2577.0 - Max: 2577.0
+00:41:22.220 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.9 - 99.9%:  2.9 - Max:  2.9 | Pub Delay Latency (us) avg: 1943.1 - 50%: 2088.0 - 99%: 2544.0 - 99.9%: 2615.0 - Max: 2615.0
+00:41:32.431 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.3 - 99.9%:  4.0 - Max:  4.0 | Pub Delay Latency (us) avg: 1955.2 - 50%: 2087.0 - 99%: 2562.0 - 99.9%: 2595.0 - Max: 2595.0
+00:41:42.654 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  2.0 - 99.9%:  4.4 - Max:  4.4 | Pub Delay Latency (us) avg: 1964.7 - 50%: 2088.0 - 99%: 2576.0 - 99.9%: 2609.0 - Max: 2609.0
+00:41:52.873 [main] INFO WorkloadGenerator - Pub rate    96.1 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.8 - 99.9%:  4.6 - Max:  4.6 | Pub Delay Latency (us) avg: 1931.7 - 50%: 2087.0 - 99%: 2599.0 - 99.9%: 2613.0 - Max: 2613.0
+00:41:52.892 [kafka-admin-client-thread | mq-bench-kafka-lat] INFO NetworkClient - [AdminClient clientId=mq-bench-kafka-lat] Node -1 disconnected.
+00:42:03.080 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.8 - 99.9%: 20.7 - Max: 20.7 | Pub Delay Latency (us) avg: 1953.2 - 50%: 2087.0 - 99%: 2572.0 - 99.9%: 2615.0 - Max: 2615.0
+00:42:13.301 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.8 - 99.9%:  4.5 - Max:  4.5 | Pub Delay Latency (us) avg: 2005.9 - 50%: 2086.0 - 99%: 2478.0 - 99.9%: 2553.0 - Max: 2553.0
+00:42:23.507 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  2.1 - 99.9%:  4.4 - Max:  4.4 | Pub Delay Latency (us) avg: 1949.3 - 50%: 2086.0 - 99%: 2563.0 - 99.9%: 3723.0 - Max: 3723.0
+00:42:33.713 [main] INFO WorkloadGenerator - Pub rate    95.9 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    95.9 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.7 - 99.9%:  4.5 - Max:  4.5 | Pub Delay Latency (us) avg: 2009.3 - 50%: 2087.0 - 99%: 2479.0 - 99.9%: 2594.0 - Max: 2594.0
+00:42:43.930 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.8 - 99.9%: 11.1 - Max: 11.1 | Pub Delay Latency (us) avg: 1977.5 - 50%: 2086.0 - 99%: 2509.0 - 99.9%: 2604.0 - Max: 2604.0
+00:42:54.132 [main] INFO WorkloadGenerator - Pub rate    96.1 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.1 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 99%:  1.2 - 99.9%:  3.9 - Max:  3.9 | Pub Delay Latency (us) avg: 1974.4 - 50%: 2087.0 - 99%: 2534.0 - 99.9%: 2603.0 - Max: 2603.0
+00:43:04.339 [main] INFO WorkloadGenerator - Pub rate    96.0 msg/s /  3.0 MB/s | Pub err     0.0 err/s | Cons rate    96.0 msg/s /  3.0 MB/s | Backlog:  0.0 K | Pub Latency (ms) avg:  0.7 - 50%:  0.6 - 99%:  2.0 - 99.9%:  7.8 - Max:  7.8 | Pub Delay Latency (us) avg: 1987.0 - 50%: 2087.0 - 99%: 2513.0 - 99.9%: 2606.0 - Max: 2606.0
+00:43:04.532 [main] INFO WorkloadGenerator - ----- Aggregated Pub Latency (ms) avg:  0.6 - 50%:  0.6 - 95%:  1.1 - 99%:  1.9 - 99.9%:  4.4 - 99.99%: 11.1 - Max: 20.7 | Pub Delay (us)  avg: 1916.0 - 50%: 2087.0 - 95%: 2405.0 - 99%: 2571.0 - 99.9%: 2614.0 - 99.99%: 3778.0 - Max: 6901.0
+00:43:05.395 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka-lat] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+00:43:05.398 [main] INFO Metrics - Metrics scheduler closed
+00:43:05.398 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+00:43:05.398 [main] INFO Metrics - Metrics reporters closed
+00:43:05.398 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka-lat unregistered
+00:43:05.451 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Revoke previously assigned partitions test-topic-0000000-ZxOsWjI-0
+00:43:05.451 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Member mq-bench-kafka-lat-9fedf2e9-b717-41c1-9d91-fd9b4ff3da92 sending LeaveGroup request to coordinator localhost:9092 (id: 2147483646 rack: null) due to the consumer is being closed
+00:43:05.452 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Resetting generation and member id due to: consumer pro-actively leaving the group
+00:43:05.452 [main] INFO ConsumerCoordinator - [Consumer clientId=mq-bench-kafka-lat, groupId=sub-000-rsqLKnw] Request joining group due to: consumer pro-actively leaving the group
+00:43:05.455 [main] INFO Metrics - Metrics scheduler closed
+00:43:05.456 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+00:43:05.456 [main] INFO Metrics - Metrics reporters closed
+00:43:05.456 [main] INFO AppInfoParser - App info kafka.consumer for mq-bench-kafka-lat unregistered
+00:43:05.456 [main] INFO KafkaProducer - [Producer clientId=mq-bench-kafka-lat] Closing the Kafka producer with timeoutMillis = 9223372036854775807 ms.
+00:43:05.456 [main] INFO Metrics - Metrics scheduler closed
+00:43:05.456 [main] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+00:43:05.457 [main] INFO Metrics - Metrics reporters closed
+00:43:05.457 [main] INFO AppInfoParser - App info kafka.producer for mq-bench-kafka-lat unregistered
+00:43:05.457 [kafka-admin-client-thread | mq-bench-kafka-lat] INFO AppInfoParser - App info kafka.admin.client for mq-bench-kafka-lat unregistered
+00:43:05.457 [kafka-admin-client-thread | mq-bench-kafka-lat] INFO Metrics - Metrics scheduler closed
+00:43:05.457 [kafka-admin-client-thread | mq-bench-kafka-lat] INFO Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+00:43:05.458 [kafka-admin-client-thread | mq-bench-kafka-lat] INFO Metrics - Metrics reporters closed
+00:43:05.458 [main] INFO Benchmark - Writing test result into latency-3mbps-null-2026-04-27-00-43-05.json

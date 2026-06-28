@@ -1,0 +1,20 @@
+# workloads/param/acks_all.yaml
+name: acks-all
+topics: 1
+partitionsPerTopic: 1
+messageSize: 1024
+producerRate: 0
+producersPerTopic: 1
+useRandomizedPayloads: true
+randomizedPayloadPoolSize: 1000
+subscriptionsPerTopic: 1
+consumerPerSubscription: 1
+testDurationMinutes: 5
+warmupDurationMinutes: 1
+
+# Kafka driver config override section
+configurations:
+  producerConfig: |
+    linger.ms=0
+    batch.size=16384
+    acks=all

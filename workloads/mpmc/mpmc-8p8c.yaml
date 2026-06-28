@@ -1,0 +1,26 @@
+# workloads/mpmc/mpmc-8p8c.yaml
+# 8 Producers × 8 Consumers — MPMC scaling experiment.
+# Uses 8 partitions so each producer/consumer has its own partition.
+# Message size: 1 KB (mid-range, keeps results comparable across topologies).
+#
+# Scaling insight: Kafka's throughput should scale near-linearly with P because
+# each producer writes to a separate partition (no lock contention).
+# RabbitMQ routes through a single exchange, so lock contention grows with P.
+
+name: mpmc-8p8c
+
+topics: 1
+partitionsPerTopic: 8
+messageSize: 1024
+
+# 0 = find max sustainable rate
+producerRate: 0
+
+producersPerTopic: 8
+useRandomizedPayloads: true
+randomizedPayloadPoolSize: 1000
+subscriptionsPerTopic: 8
+consumerPerSubscription: 1
+
+testDurationMinutes: 5
+warmupDurationMinutes: 1

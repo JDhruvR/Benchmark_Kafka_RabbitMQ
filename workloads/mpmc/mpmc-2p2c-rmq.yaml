@@ -1,0 +1,26 @@
+# workloads/mpmc/mpmc-2p2c.yaml
+# 2 Producers × 2 Consumers — MPMC scaling experiment.
+# Uses 2 partitions so each producer/consumer has its own partition.
+# Message size: 1 KB (mid-range, keeps results comparable across topologies).
+#
+# Scaling insight: Kafka's throughput should scale near-linearly with P because
+# each producer writes to a separate partition (no lock contention).
+# RabbitMQ routes through a single exchange, so lock contention grows with P.
+
+name: mpmc-2p2c
+
+topics: 1
+partitionsPerTopic: 1
+messageSize: 1024
+
+# 0 = find max sustainable rate
+producerRate: 0
+
+producersPerTopic: 2
+useRandomizedPayloads: true
+randomizedPayloadPoolSize: 1000
+subscriptionsPerTopic: 2
+consumerPerSubscription: 1
+
+testDurationMinutes: 5
+warmupDurationMinutes: 1

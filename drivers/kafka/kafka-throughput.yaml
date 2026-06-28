@@ -1,0 +1,37 @@
+# drivers/kafka/kafka-throughput.yaml
+# Kafka driver tuned for MAXIMUM THROUGHPUT.
+# Key settings:
+#   batch.size=1048576    — large batches amortise per-message overhead
+#   linger.ms=5           — give the producer time to fill batches
+#   compression.type=lz4  — reduces network I/O at modest CPU cost
+#   acks=1                — leader ack only (matches paper's setup)
+#
+# This config is what makes Kafka dramatically outperform RabbitMQ
+# in throughput benchmarks. See analysis/perf_root_cause.py for the breakdown.
+
+driverClass: io.openmessaging.benchmark.driver.kafka.KafkaBenchmarkDriver
+
+# Single partition, single broker — matches original paper (1P1C topology)
+replicationFactor: 1
+
+topicConfig: |
+  min.insync.replicas=1
+
+commonConfig: |
+  bootstrap.servers=localhost:9092
+  client.id=mq-bench-kafka
+
+producerConfig: |
+  acks=1
+  linger.ms=5
+  batch.size=1048576
+  compression.type=none
+  max.request.size=4194304
+  buffer.memory=67108864
+
+consumerConfig: |
+  auto.offset.reset=earliest
+  enable.auto.commit=false
+  fetch.min.bytes=1
+  fetch.max.wait.ms=500
+  max.partition.fetch.bytes=10485760
